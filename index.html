@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ankit Sharma — iOS Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Ankit Sharma, iOS Developer with 4.5+ years of experience building native iOS apps in Swift, SwiftUI, and UIKit."
+  />
+
+  <!-- Google Fonts: Outfit (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Fixed 3D-style parallax starfield canvas -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- Subtle radial nebula backdrop -->
+  <div class="nebula-bg" aria-hidden="true"></div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar glass" aria-label="Primary Navigation">
+      <a href="#top" class="brand" aria-label="Ankit Sharma Home">
+        ANKIT<span class="brand-dot">.</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu glass" id="mobileMenu" hidden>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top" class="page-content">
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <!-- Ambient glowing orbs -->
+      <div class="ambient-orb orb-indigo" aria-hidden="true"></div>
+      <div class="ambient-orb orb-purple" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <!-- Apple Icon Badge -->
+        <div class="hero-icon" aria-hidden="true">
+          <svg viewBox="0 0 384 512" width="60" height="60" fill="currentColor">
+            <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
+          </svg>
+        </div>
+
+        <div class="availability-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Open to iOS Developer Opportunities</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span>iOS</span>
+          <span class="text-gradient">Developer</span>
+        </h1>
+
+        <p class="hero-stack">Ankit Sharma &bull; Swift &bull; SwiftUI &bull; UIKit</p>
+
+        <p class="hero-subtitle">
+          Native iOS Developer with 4.5+ years of progressive experience building, enhancing,
+          and shipping production iOS applications across multiple international markets.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">
+            Explore Projects
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <span>Let's Talk</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left: Developer Visual Portrait Card (replace inner markup with <img src="./assets/profile.jpg" alt="Ankit Sharma"> whenever ready) -->
+          <div class="about-visual-wrap reveal">
+            <div class="about-visual glow-card" style="--glow-bg: rgba(99, 102, 241, 0.22);">
+              <div class="visual-inner">
+                <div class="visual-glow-ring" aria-hidden="true"></div>
+                <div class="code-card">
+                  <div class="code-dots" aria-hidden="true">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                  </div>
+                  <pre class="code-snippet"><code><span class="kw">struct</span> <span class="type">AnkitSharma</span>: <span class="type">iOSDeveloper</span> {
+  <span class="kw">let</span> experience = <span class="str">"4.5+ Years"</span>
+  <span class="kw">let</span> stack = [<span class="str">"Swift"</span>, <span class="str">"SwiftUI"</span>, <span class="str">"UIKit"</span>]
+  <span class="kw">let</span> shipped = <span class="num">8</span> <span class="cmt">// 5 iOS • 3 Web</span>
+  <span class="kw">let</span> markets = [<span class="str">"AU"</span>, <span class="str">"UK"</span>, <span class="str">"IN"</span>]
+  <span class="kw">let</span> arch = [<span class="str">"MVVM"</span>, <span class="str">"MVC"</span>]
+}</code></pre>
+                </div>
+
+                <div class="visual-footer">
+                  <div class="monogram" aria-hidden="true">AS</div>
+                  <div>
+                    <p class="visual-name">Ankit Sharma</p>
+                    <p class="visual-loc">Pinjore, Panchkula, Haryana, India</p>
+                  </div>
+                </div>
+              </div>
+              <div class="visual-tint" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- Right: Bio + 4 Stats -->
+          <div class="about-copy reveal">
+            <p class="eyebrow">Who I Am</p>
+            <h2 class="section-title">About Me</h2>
+
+            <p class="body-lg">
+              I'm a native iOS Developer with 4.5+ years of progressive experience building,
+              enhancing, and shipping production iOS applications across Australia, the United
+              Kingdom, and India.
+            </p>
+            <p class="body-lg">
+              My work centers on clean MVVM and MVC architectures, reliable RESTful API &amp;
+              Firebase integration, peer code reviews, unit testing, and seamless end-to-end
+              App Store delivery alongside Agile Scrum and QA automation teams.
+            </p>
+
+            <div class="stats-grid">
+              <div class="stat-box glow-card" style="--glow-bg: rgba(99, 102, 241, 0.16);">
+                <p class="stat-value">4.5+ Years</p>
+                <p class="stat-label">Native iOS Engineering</p>
+              </div>
+              <div class="stat-box glow-card" style="--glow-bg: rgba(168, 85, 247, 0.16);">
+                <p class="stat-value">Swift &amp; SwiftUI</p>
+                <p class="stat-label">+ UIKit &amp; iOS SDK</p>
+              </div>
+              <div class="stat-box glow-card" style="--glow-bg: rgba(59, 130, 246, 0.16);">
+                <p class="stat-value">8 Live Apps</p>
+                <p class="stat-label">5 App Store &amp; 3 Web</p>
+              </div>
+              <div class="stat-box glow-card" style="--glow-bg: rgba(16, 185, 129, 0.16);">
+                <p class="stat-value">4 Teams</p>
+                <p class="stat-label">Agile Scrum &amp; QA Delivery</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Credentials</p>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="edu-grid">
+          <!-- Education Card -->
+          <article class="edu-card glow-card reveal" style="--glow-bg: rgba(99, 102, 241, 0.15);">
+            <svg class="card-watermark" viewBox="0 0 24 24" width="120" height="120" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+
+            <div class="edu-meta">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+              <span>2019 – 2022</span>
+            </div>
+
+            <h3 class="card-title">Bachelor of Technology (B.Tech)</h3>
+            <p class="card-subtitle">Guru Gobind Singh Indraprastha University</p>
+
+            <span class="indigo-pill">Undergraduate Degree</span>
+
+            <ul class="bullet-list">
+              <li>Strong foundation in systems programming, data structures, and algorithms (C++).</li>
+              <li>Built core engineering habits around modular design and software reliability.</li>
+              <li>Transitioned into native Apple platform engineering with Swift and UIKit.</li>
+            </ul>
+          </article>
+
+          <!-- Certifications Card -->
+          <article class="edu-card glow-card reveal" style="--glow-bg: rgba(168, 85, 247, 0.15);">
+            <svg class="card-watermark" viewBox="0 0 24 24" width="120" height="120" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
+
+            <div class="edu-meta">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+              <span>Continuous Learning</span>
+            </div>
+
+            <h3 class="card-title">iOS Certifications</h3>
+            <p class="card-subtitle">Specialized Apple Platform Training</p>
+
+            <span class="indigo-pill">Verified Courses</span>
+
+            <ul class="bullet-list">
+              <li><strong>iOS Developer Bootcamp</strong> — Angela Yu</li>
+              <li><strong>SwiftUI MasterClass</strong> — Robert Petras</li>
+              <li>Ongoing mastery of SwiftUI, modern MVVM patterns, and App Store release workflows.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Career Progression</p>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="exp-stack" id="experienceList">
+          <!-- Populated cleanly from script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <p class="eyebrow">My Toolkit</p>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Frameworks, architecture patterns, and engineering tools used across production iOS releases.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" id="skillFilters" role="tablist" aria-label="Skill categories">
+          <!-- Populated from script.js -->
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Populated from script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <p class="eyebrow">Shipped Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+              Live native iOS and web applications delivered across Australia, the UK, and India.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" id="projectFilters" role="tablist" aria-label="Project categories">
+          <!-- Populated from script.js -->
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Populated from script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <!-- Decorative corner rings matching reference -->
+          <div class="ring ring-tr" aria-hidden="true"></div>
+          <div class="ring ring-bl" aria-hidden="true"></div>
+
+          <div class="contact-inner">
+            <p class="eyebrow">Let's Connect</p>
+            <h2 class="contact-title">Ready to Discuss a Project?</h2>
+            <p class="contact-subtitle">
+              Open to iOS Developer roles and collaborative app projects. Let's build something reliable and polished together.
+            </p>
+            <p class="contact-meta">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Pinjore, Panchkula, Haryana, India</span>
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:ankit.sharma2001@icloud.com" class="email-link">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>ankit.sharma2001@icloud.com</span>
+              </a>
+
+              <div class="contact-icon-row">
+                <button
+                  type="button"
+                  id="copyEmailBtn"
+                  class="icon-btn"
+                  aria-label="Copy email address"
+                  title="Copy email address"
+                >
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                </button>
+
+                <a
+                  href="tel:+918700856038"
+                  class="icon-btn"
+                  aria-label="Call +91 87008 56038"
+                  title="+91 87008 56038"
+                >
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/ankitiosdev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-btn"
+                  aria-label="LinkedIn Profile"
+                  title="LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </a>
+
+                <a
+                  href="https://ankit-sharma-portfolio-zeta.vercel.app/cv.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="resume-btn"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="12" y1="18" x2="12" y2="12" />
+                    <polyline points="9 15 12 18 15 15" />
+                  </svg>
+                  <span>Resume</span>
+                </a>
+              </div>
+            </div>
+
+            <p class="contact-phone">Direct Phone: <a href="tel:+918700856038">+91 87008 56038</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Ambient Music Player -->
+  <aside class="music-player glass" id="musicPlayer" aria-label="Ambient background music player">
+    <button
+      type="button"
+      class="music-toggle"
+      id="musicToggle"
+      aria-label="Play ambient music"
+      aria-pressed="false"
+      title="Play / Pause ambient music"
+    >
+      <svg class="icon-play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+        <path d="M8 5.14v14l11-7-11-7z" />
+      </svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+        <path d="M6 5h4v14H6zm8 0h4v14h-4z" />
+      </svg>
+    </button>
+
+    <div class="music-meta">
+      <div class="eq-bars" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="music-text">
+        <span class="music-title" id="musicTitle">Deep Space</span>
+        <span class="music-status" id="musicStatus">Ambient • Tap to play</span>
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="music-next"
+      id="musicNext"
+      aria-label="Switch ambient track"
+      title="Switch track"
+    >
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="5 4 15 12 5 20 5 4" />
+        <line x1="19" y1="5" x2="19" y2="19" />
+      </svg>
+    </button>
+  </aside>
+
+  <!-- Toast feedback for Copy Email -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand">ANKIT<span class="brand-dot">.</span></a>
+      <p class="copyright">© 2026 Ankit Sharma. All rights reserved.</p>
+      <p class="footer-tag">iOS Developer Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
